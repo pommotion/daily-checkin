@@ -72,8 +72,27 @@ def classify(text: str, status: int, site: dict) -> tuple[str, bool]:
             code = data.get("code")
             if code == 0:
                 detail = data.get("data", {})
-                credits = detail.get("rewardCredits", "?") if isinstance(detail, dict) else "?"
-                return (f"✅ {site['name']}签到成功 — +{credits} credits", True)
+                if isinstance(detail, dict):
+                    credits = detail.get("rewardCredits", "?")
+                    extras = []
+                    if "proRelaxGranted" in detail or "proRelaxGrantedCount" in detail:
+                        granted = detail.get("proRelaxGranted")
+                        cnt = detail.get("proRelaxGrantedCount", 0)
+                        extras.append(f"proRelax={granted}({cnt})")
+                    free_usages = detail.get("freeUsages")
+                    if isinstance(free_usages, dict) and free_usages:
+                        fu_parts = []
+                        for k, v in free_usages.items():
+                            rem = v.get("remaining", v) if isinstance(v, dict) else v
+                            short_k = k.split(":")[1] if ":" in k else k
+                            fu_parts.append(f"{short_k}={rem}")
+                        extras.append("freeUsages[" + ", ".join(fu_parts) + "]")
+                    logger.info(f"  [{site['name']}] checkin raw data: {json.dumps(detail, ensure_ascii=False)[:500]}")
+                    extra_str = f" | {' · '.join(extras)}" if extras else ""
+                else:
+                    credits = "?"
+                    extra_str = ""
+                return (f"✅ {site['name']}签到成功 — +{credits} credits{extra_str}", True)
             if code == 28101:
                 return (f"✅ {site['name']}今日已签到 — Already checked in today", True)
         except Exception:
