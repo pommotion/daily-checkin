@@ -1,7 +1,7 @@
 {
   "credentials": {
     "ListenHub-会员": {
-      "jwt_days_left": 25,
+      "jwt_days_left": 24,
       "jwt_exp": "2026-12-29T17:47:28+00:00"
     },
     "ListenHub-免费": {
@@ -18,7 +18,7 @@
       "cf_first_seen": "2026-10-31"
     }
   },
-  "last_run_at": "2026-12-04T02:03:24.179890+08:00",
+  "last_run_at": "2026-12-05T07:10:40.465669+08:00",
   "libtv": {},
   "moss_daily": {
     "moss_daily_v***@gmail.com": {
@@ -32,16 +32,11 @@
     "updated_at": "2026-11-16 04:59"
   },
   "runninghub": {
-    "access_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5ODkxMzAwMSwiY3JlYXRlZCI6MTc5NjMyMTAwMTY5MywidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.PiDUzVKdAqQWOEfVH7tQCF2a1ynEoe0xdBbQCVm_Qp7vGInHevMMcF1EW1_Tk8j74xoJXCwmhVvLFZF1WqHvwA",
-    "refresh_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTgwMTUwNTAwMSwiY3JlYXRlZCI6MTc5NjMyMTAwMTY5MywidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.VbK5zFv66veARAlFlfLFZsqsdVo1Uix9xOSJZ2r7XLVZs4wDq9tuar2HwuoZrEP24NjzSZX0BSzPGFqO2YqmGg",
-    "updated_at": "2026-12-04 02:03"
+    "access_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5OTAxNzgzOSwiY3JlYXRlZCI6MTc5NjQyNTgzOTMxNCwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.53WYK3NL0woYoZZxDRs69BnBg7FZblWjHRKrr5ZqeRWVMpmP7nnvGaRGWmTzg8WTK3JqScOD4y61r-I5ArTwZw",
+    "refresh_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTgwMTYwOTgzOSwiY3JlYXRlZCI6MTc5NjQyNTgzOTMxNCwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.OyNYGzgY0kRl3mVNgNpu922ZDEDhZ5OapWCmzTkHTs9ym0rtwfQqS0Ht6lbbgBCHeChyeR5dBYca60rFXfcn-A",
+    "updated_at": "2026-12-05 07:10"
   },
   "runs": [
-    {
-      "date": "2026-11-10",
-      "fail": 1,
-      "success": 4
-    },
     {
       "date": "2026-11-11",
       "fail": 1,
@@ -186,23 +181,28 @@
       "date": "2026-12-04",
       "fail": 0,
       "success": 5
+    },
+    {
+      "date": "2026-12-05",
+      "fail": 0,
+      "success": 5
     }
   ],
   "sites": {
     "LibTV": {
       "fail_streak": 0,
-      "last_run": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_run": "2026-12-05",
+      "last_success": "2026-12-05",
       "total_fails": 0,
-      "total_runs": 80
+      "total_runs": 81
     },
     "ListenHub-会员": {
       "fail_streak": 0,
-      "last_run": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_run": "2026-12-05",
+      "last_success": "2026-12-05",
       "recovered_at": "2026-11-08",
       "total_fails": 11,
-      "total_runs": 139
+      "total_runs": 140
     },
     "ListenHub-免费": {
       "fail_streak": 4,
@@ -213,26 +213,26 @@
     },
     "ModelScope": {
       "fail_streak": 0,
-      "last_run": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_run": "2026-12-05",
+      "last_success": "2026-12-05",
       "recovered_at": "2026-11-17",
       "total_fails": 7,
-      "total_runs": 80
+      "total_runs": 81
     },
     "Moss-API": {
       "fail_streak": 0,
-      "last_run": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_run": "2026-12-05",
+      "last_success": "2026-12-05",
       "recovered_at": "2026-11-17",
       "total_fails": 27,
-      "total_runs": 115
+      "total_runs": 116
     },
     "RunningHub": {
       "fail_streak": 0,
-      "last_run": "2026-12-04",
-      "last_success": "2026-12-04",
+      "last_run": "2026-12-05",
+      "last_success": "2026-12-05",
       "total_fails": 0,
-      "total_runs": 23
+      "total_runs": 24
     },
     "WorkBuddy": {
       "fail_streak": 0,
