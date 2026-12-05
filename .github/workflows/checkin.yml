@@ -132,10 +132,11 @@ jobs:
              - Cookie/JWT 过期（401/登录失效）→ 第 2 步
              - Cloudflare 拦截 + 海豚湾 → 忽略并关单（已迁本地 launchd，GH 侧已禁用）
              - 代码/接口改版 → 只报告，不自行改代码
-          2. Cookie 过期修复: 请用户在登录态浏览器 DevTools → Network 任选请求 →
-             Copy as cURL 取 Cookie 头 →
+          2. Cookie 过期修复: 先在 ego lite 地址栏开 chrome://flags，搜 cookie，把「Allow cookie
+             reads over the Node CDP bridge」切 Enabled 并重启（修复完关回 Default），
+             然后 agent 用 page.cdp("Network.getAllCookies") 代抓该站 Cookie →
              gh secret set <SECRET> -R pommotion/daily-checkin
-             （ego-browser v2.2.1 起禁止读 Cookie，不能再代抓）
+             开关不可用时退回手抓: 登录态浏览器 DevTools → Network 任选请求 → Copy as cURL 取 Cookie 头
              Secret 映射: 海豚湾=HITUN_CURL_BASH, ListenHub会员=LISTENHUB_PRO_CURL_BASH, Igly=IGLY_CREDENTIALS
           3. 修复后触发验证: gh workflow run daily-checkin -R pommotion/daily-checkin --ref main
              60s 后确认新 run success → 本工单标 Done

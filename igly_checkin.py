@@ -22,8 +22,10 @@
 
 Secret:
   IGLY_CREDENTIALS = {"cookie": "<igly.ai 整段 Cookie 头>"} 或裸串（同 MODELSCOPE_CREDENTIALS）
-  抓取: 登录态浏览器 DevTools → Network 任选 /api/trpc 请求 → Copy as cURL 取 Cookie 头
-        （ego-browser v2.2.1 起禁止读 Cookie，无法代抓）
+  抓取（2026-12-05 验证）: ego lite 地址栏开 chrome://flags，搜 cookie，把「Allow cookie reads
+        over the Node CDP bridge」切 Enabled 并重启（用完关回 Default），agent 即可用
+        page.cdp("Network.getAllCookies") 代抓；或用户手抓: DevTools → Network 任选 /api/trpc
+        请求 → Copy as cURL 取 Cookie 头
 """
 from __future__ import annotations
 
