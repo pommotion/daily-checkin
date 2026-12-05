@@ -24,6 +24,7 @@ from libtv_checkin import run_libtv_checkin
 from workbuddy_checkin import run_workbuddy_checkin
 from modelscope_checkin import run_modelscope_checkin
 from runninghub_checkin import run_runninghub_checkin
+from igly_checkin import run_igly_checkin
 
 logger = logging.getLogger(__name__)
 
@@ -184,6 +185,9 @@ def run_site_checkin(site: dict, state: dict | None = None) -> tuple[bool, str]:
 
     if auth_mode == "runninghub":
         return run_runninghub_checkin(site, state or {})
+
+    if auth_mode == "igly":
+        return run_igly_checkin(site, state or {})
 
     return run_curl_checkin(site)
 

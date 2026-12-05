@@ -103,6 +103,14 @@ SITES = [
         "curl_bash_env": "RUNNINGHUB_REFRESH_TOKEN",
         "enabled": True,
     },
+    {
+        "name": "Igly",
+        "auth_mode": "igly",
+        # IGLY_CREDENTIALS = {"cookie": "<igly.ai 整段 Cookie 头>"}（或裸串）
+        # 每日签到 7 天一轮 10/10/20/10/10/10/30，UTC 00:00 重置；签到积分永不过期
+        "credentials_env": "IGLY_CREDENTIALS",
+        "enabled": True,
+    },
 ]
 
 
@@ -133,7 +141,7 @@ def get_enabled_sites() -> list[dict]:
             token = os.getenv(site.get("refresh_token_env", ""), "")
             if token:
                 site_copy["refresh_token"] = token
-        elif site.get("auth_mode") == "libtv" or site.get("auth_mode") == "modelscope":
+        elif site.get("auth_mode") in ("libtv", "modelscope", "igly"):
             creds = os.getenv(site["credentials_env"], "")
             if not creds:
                 continue
@@ -169,6 +177,9 @@ def get_disabled_reasons() -> list[str]:
         elif site.get("auth_mode") == "modelscope":
             if not os.getenv(site["credentials_env"], ""):
                 reasons.append(f"⚠️ {site['name']} — Secret {site['credentials_env']} 未配置（网页 Cookie JSON）")
+        elif site.get("auth_mode") == "igly":
+            if not os.getenv(site["credentials_env"], ""):
+                reasons.append(f"⚠️ {site['name']} — Secret {site['credentials_env']} 未配置（igly.ai Cookie JSON）")
         elif site.get("auth_mode") == "workbuddy":
             if not os.getenv(site["credentials_env"], ""):
                 reasons.append(

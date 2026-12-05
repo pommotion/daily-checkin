@@ -48,6 +48,7 @@ curl_bash 回放模式已能覆盖绝大多数签到场景。
 | `LIBTV_CREDENTIALS` | LibTV 每日登录积分，JSON `{"token","webid"}` |
 | `WORKBUDDY_CREDENTIALS` | WorkBuddy 兜底种子，JSON accessToken 等（轮换链在 state） |
 | `MODELSCOPE_CREDENTIALS` | 魔搭每日登录魔粒，JSON `{"cookie":"<整段 Cookie 头>"}` |
+| `IGLY_CREDENTIALS` | Igly 每日签到（7 天连签，UTC 00:00 重置），JSON `{"cookie":"<igly.ai 整段 Cookie 头>"}` |
 
 <!-- 已停用：LISTENHUB_FREE_CURL_BASH（JWT 过期不续，sites.py enabled: False）
      已移除：RENZHE_* / IDKEY_CURL_BASH — Passkey / cf_clearance IP 绑定无法自动化 -->
