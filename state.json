@@ -1,7 +1,7 @@
 {
   "credentials": {
     "ListenHub-会员": {
-      "jwt_days_left": 20,
+      "jwt_days_left": 19,
       "jwt_exp": "2026-12-29T17:47:28+00:00"
     },
     "ListenHub-免费": {
@@ -18,7 +18,7 @@
       "cf_first_seen": "2026-10-31"
     }
   },
-  "last_run_at": "2026-12-09T09:49:06.805479+08:00",
+  "last_run_at": "2026-12-10T14:14:05.266798+08:00",
   "libtv": {},
   "moss_daily": {
     "moss_daily_v***@gmail.com": {
@@ -32,16 +32,11 @@
     "updated_at": "2026-11-16 04:59"
   },
   "runninghub": {
-    "access_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5Njg2NzM0NCwiY3JlYXRlZCI6MTc5Njc4MDk0NDkwNiwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.Je1t2tz1TSFP8ueWOimn0Hu03Gzt9X-YgD1r2GRVOtsqu-Sa3x0tkp1_OMpwbsSTDIlRXaJCUBD5_TZR6gETMg",
-    "refresh_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5Njk1Mzc0NCwiY3JlYXRlZCI6MTc5Njc4MDk0NDkwNywidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.N_W-DgsmnMOK7fVLvS0gnE0kyKZtw2akD5f7ksipMeN-W77vZvlAmyVkUpi09U-oailQzD9TlTnLAX_byLE-Dg",
-    "updated_at": "2026-12-09 09:49"
+    "access_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5Njk2OTY0MywiY3JlYXRlZCI6MTc5Njg4MzI0MzQxOSwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.QLh7LU6Vgrbp7WvzBZIQ4DnMeQFe19eSwiB6BL1y1SCVCFFf50WCJB4G3idwl0hviKev8EafZ70CW0pbevXeXA",
+    "refresh_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5NzA1NjA0MywiY3JlYXRlZCI6MTc5Njg4MzI0MzQxOSwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.Z5B2P5ZEsU172FbSggPojBdjXRyKd2wM70ougturn5Hs5O_lQNyHJfzDDbjVsVw0uEP5e6WVLK1dD5XeX4t2zg",
+    "updated_at": "2026-12-10 14:14"
   },
   "runs": [
-    {
-      "date": "2026-11-17",
-      "fail": 2,
-      "success": 4
-    },
     {
       "date": "2026-11-17",
       "fail": 1,
@@ -186,30 +181,35 @@
       "date": "2026-12-09",
       "fail": 0,
       "success": 6
+    },
+    {
+      "date": "2026-12-10",
+      "fail": 0,
+      "success": 6
     }
   ],
   "sites": {
     "Igly": {
       "fail_streak": 0,
-      "last_run": "2026-12-09",
-      "last_success": "2026-12-09",
+      "last_run": "2026-12-10",
+      "last_success": "2026-12-10",
       "total_fails": 0,
-      "total_runs": 5
+      "total_runs": 6
     },
     "LibTV": {
       "fail_streak": 0,
-      "last_run": "2026-12-09",
-      "last_success": "2026-12-09",
+      "last_run": "2026-12-10",
+      "last_success": "2026-12-10",
       "total_fails": 0,
-      "total_runs": 87
+      "total_runs": 88
     },
     "ListenHub-会员": {
       "fail_streak": 0,
-      "last_run": "2026-12-09",
-      "last_success": "2026-12-09",
+      "last_run": "2026-12-10",
+      "last_success": "2026-12-10",
       "recovered_at": "2026-11-08",
       "total_fails": 11,
-      "total_runs": 146
+      "total_runs": 147
     },
     "ListenHub-免费": {
       "fail_streak": 4,
@@ -220,26 +220,26 @@
     },
     "ModelScope": {
       "fail_streak": 0,
-      "last_run": "2026-12-09",
-      "last_success": "2026-12-09",
+      "last_run": "2026-12-10",
+      "last_success": "2026-12-10",
       "recovered_at": "2026-11-17",
       "total_fails": 7,
-      "total_runs": 87
+      "total_runs": 88
     },
     "Moss-API": {
       "fail_streak": 0,
-      "last_run": "2026-12-09",
-      "last_success": "2026-12-09",
+      "last_run": "2026-12-10",
+      "last_success": "2026-12-10",
       "recovered_at": "2026-11-17",
       "total_fails": 27,
-      "total_runs": 122
+      "total_runs": 123
     },
     "RunningHub": {
       "fail_streak": 0,
-      "last_run": "2026-12-09",
-      "last_success": "2026-12-09",
+      "last_run": "2026-12-10",
+      "last_success": "2026-12-10",
       "total_fails": 0,
-      "total_runs": 30
+      "total_runs": 31
     },
     "WorkBuddy": {
       "fail_streak": 0,
