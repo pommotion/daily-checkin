@@ -25,16 +25,11 @@
       "credit": 0,
       "grant_source": "log_in_daily_0811",
       "grant_source_desc": "无每日登录奖励记录",
-      "points": 0.0
+      "points": 0
     }
   },
   "moss_sso": {
     "updated_at": "2026-11-16 04:59"
-  },
-  "runninghub": {
-    "access_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5ODc1MTcyNiwiY3JlYXRlZCI6MTc5ODE0NjkyNjA3OSwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.RQXMmO0yJU9xbphw0LqR_H1y0D597H2vPIYozymdjNIXtqq-vNuyhAblG_KG4AGHaWDH_GPw2gF5RNA3WXsWew",
-    "refresh_token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxODk5Njc0MTM4NjAzMDc3NjM0IiwiZXBvY2giOjE3OTMxMTAzNjA3MDQsImV4cCI6MTc5OTM1NjUyNiwiY3JlYXRlZCI6MTc5ODE0NjkyNjA3OSwidXNlcm5hbWUiOiIzNzRiODdiMGNjZTczNDJkYTM5YzNhZWE4NjIzOGRhOSIsInVzZXJSZWdpb24iOiJ6aF9DTiJ9.0ViaiKNKd6oB_eUbt8GrssGlvfP8bt_zjPxFekQKsjfcDp874hg9s58KdcU9oZGzixMzpoS0ZugrBxLWPhjSKg",
-    "updated_at": "2026-12-25 05:15"
   },
   "runs": [
     {
