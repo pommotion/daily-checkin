@@ -101,7 +101,10 @@ SITES = [
         "refresh_token_env": "RUNNINGHUB_REFRESH_TOKEN",
         # 挂到 curl_bash_env 仅为让 health.py 的 JWT 到期预警提示正确的 Secret 名
         "curl_bash_env": "RUNNINGHUB_REFRESH_TOKEN",
-        "enabled": True,
+        # 2026-12-29 起迁本地 launchd：GH runner → www.runninghub.cn 频繁 30s 读超时
+        # （12-17~12-29 的 8 次失败全是它），本机实测 0.5-1.0s。
+        # 本地：~/AgentWork/runninghub-local-checkin/rh_local.py（每天 09:26，state 独立）
+        "enabled": False,
     },
     {
         "name": "Igly",
