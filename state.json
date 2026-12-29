@@ -1,8 +1,8 @@
 {
   "credentials": {
     "ListenHub-会员": {
-      "jwt_days_left": 0,
-      "jwt_exp": "2026-12-29T17:47:28+00:00"
+      "jwt_days_left": 59,
+      "jwt_exp": "2027-02-27T07:07:54+00:00"
     },
     "ListenHub-免费": {
       "jwt_days_left": -4,
@@ -18,14 +18,14 @@
       "cf_first_seen": "2026-10-31"
     }
   },
-  "last_run_at": "2026-12-29T08:37:18.992538+08:00",
+  "last_run_at": "2026-12-29T15:10:21.514326+08:00",
   "libtv": {},
   "moss_daily": {
     "moss_daily_v***@gmail.com": {
-      "credit": 0,
+      "credit": 5000,
       "grant_source": "log_in_daily_0811",
-      "grant_source_desc": "无每日登录奖励记录",
-      "points": 0.0
+      "grant_source_desc": "每日登录奖励",
+      "points": 50.0
     }
   },
   "moss_sso": {
@@ -37,11 +37,6 @@
     "updated_at": "2026-12-29 08:36"
   },
   "runs": [
-    {
-      "date": "2026-12-01",
-      "fail": 0,
-      "success": 5
-    },
     {
       "date": "2026-12-02",
       "fail": 0,
@@ -186,6 +181,11 @@
       "date": "2026-12-29",
       "fail": 0,
       "success": 6
+    },
+    {
+      "date": "2026-12-29",
+      "fail": 1,
+      "success": 5
     }
   ],
   "sites": {
@@ -194,14 +194,14 @@
       "last_run": "2026-12-29",
       "last_success": "2026-12-29",
       "total_fails": 0,
-      "total_runs": 25
+      "total_runs": 26
     },
     "LibTV": {
       "fail_streak": 0,
       "last_run": "2026-12-29",
       "last_success": "2026-12-29",
       "total_fails": 0,
-      "total_runs": 107
+      "total_runs": 108
     },
     "ListenHub-会员": {
       "fail_streak": 0,
@@ -209,7 +209,7 @@
       "last_success": "2026-12-29",
       "recovered_at": "2026-11-08",
       "total_fails": 11,
-      "total_runs": 166
+      "total_runs": 167
     },
     "ListenHub-免费": {
       "fail_streak": 4,
@@ -224,7 +224,7 @@
       "last_success": "2026-12-29",
       "recovered_at": "2026-11-17",
       "total_fails": 7,
-      "total_runs": 107
+      "total_runs": 108
     },
     "Moss-API": {
       "fail_streak": 0,
@@ -232,15 +232,15 @@
       "last_success": "2026-12-29",
       "recovered_at": "2026-11-17",
       "total_fails": 27,
-      "total_runs": 142
+      "total_runs": 143
     },
     "RunningHub": {
-      "fail_streak": 0,
+      "fail_streak": 1,
       "last_run": "2026-12-29",
       "last_success": "2026-12-29",
       "recovered_at": "2026-12-29",
-      "total_fails": 7,
-      "total_runs": 50
+      "total_fails": 8,
+      "total_runs": 51
     },
     "WorkBuddy": {
       "fail_streak": 0,
