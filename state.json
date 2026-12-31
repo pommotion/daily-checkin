@@ -1,7 +1,7 @@
 {
   "credentials": {
     "ListenHub-会员": {
-      "jwt_days_left": 58,
+      "jwt_days_left": 57,
       "jwt_exp": "2027-02-27T07:07:54+00:00"
     },
     "ListenHub-免费": {
@@ -18,7 +18,7 @@
       "cf_first_seen": "2026-10-31"
     }
   },
-  "last_run_at": "2026-12-31T06:00:03.906945+08:00",
+  "last_run_at": "2027-01-01T05:50:33.624724+08:00",
   "libtv": {},
   "moss_daily": {
     "moss_daily_v***@gmail.com": {
@@ -37,11 +37,6 @@
     "updated_at": "2026-12-29 08:36"
   },
   "runs": [
-    {
-      "date": "2026-12-05",
-      "fail": 0,
-      "success": 5
-    },
     {
       "date": "2026-12-05",
       "fail": 0,
@@ -186,30 +181,35 @@
       "date": "2026-12-31",
       "fail": 0,
       "success": 5
+    },
+    {
+      "date": "2027-01-01",
+      "fail": 0,
+      "success": 5
     }
   ],
   "sites": {
     "Igly": {
       "fail_streak": 0,
-      "last_run": "2026-12-31",
-      "last_success": "2026-12-31",
+      "last_run": "2027-01-01",
+      "last_success": "2027-01-01",
       "total_fails": 0,
-      "total_runs": 29
+      "total_runs": 30
     },
     "LibTV": {
       "fail_streak": 0,
-      "last_run": "2026-12-31",
-      "last_success": "2026-12-31",
+      "last_run": "2027-01-01",
+      "last_success": "2027-01-01",
       "total_fails": 0,
-      "total_runs": 111
+      "total_runs": 112
     },
     "ListenHub-会员": {
       "fail_streak": 0,
-      "last_run": "2026-12-31",
-      "last_success": "2026-12-31",
+      "last_run": "2027-01-01",
+      "last_success": "2027-01-01",
       "recovered_at": "2026-11-08",
       "total_fails": 11,
-      "total_runs": 170
+      "total_runs": 171
     },
     "ListenHub-免费": {
       "fail_streak": 4,
@@ -220,19 +220,19 @@
     },
     "ModelScope": {
       "fail_streak": 0,
-      "last_run": "2026-12-31",
-      "last_success": "2026-12-31",
+      "last_run": "2027-01-01",
+      "last_success": "2027-01-01",
       "recovered_at": "2026-11-17",
       "total_fails": 7,
-      "total_runs": 111
+      "total_runs": 112
     },
     "Moss-API": {
       "fail_streak": 0,
-      "last_run": "2026-12-31",
-      "last_success": "2026-12-31",
+      "last_run": "2027-01-01",
+      "last_success": "2027-01-01",
       "recovered_at": "2026-11-17",
       "total_fails": 27,
-      "total_runs": 146
+      "total_runs": 147
     },
     "RunningHub": {
       "fail_streak": 1,
